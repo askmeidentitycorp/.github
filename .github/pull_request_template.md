@@ -22,5 +22,9 @@ Fix Version:
 - [ ] No policy change needed
 - [ ] Policy change needed (link its issue; keep this feature off until the notice period ends): 
 
+## On/off switch
+<!-- Every new feature needs a switch that works without a code change. Bug fixes and small visual changes don't: write "not a new feature". -->
+- Switch name, where to flip it, and what happens when it's off: 
+
 ## Notes for reviewers
 - 
