@@ -15,5 +15,12 @@ Fix Version:
 ## How I tested
 - 
 
+## Privacy policy
+<!-- Would this make the published privacy policy untrue or incomplete? For example: a new kind of personal data, a new use for it,
+     a new company, app, SDK or tracker that receives it, a new country, or keeping it longer.
+     If yes: the policy change is published and users are told BEFORE this goes live, for the notice period the policy promises. -->
+- [ ] No policy change needed
+- [ ] Policy change needed (link its issue; keep this feature off until the notice period ends): 
+
 ## Notes for reviewers
 - 
